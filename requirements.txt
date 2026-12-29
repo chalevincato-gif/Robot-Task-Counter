@@ -1,0 +1,7 @@
+-r requirements-core.txt
+torch>=2.4,<3
+torchvision>=0.19,<1
+Pillow>=10,<14
+mcap>=1.2,<2
+lz4>=4.3,<5
+zstandard>=0.22,<1
